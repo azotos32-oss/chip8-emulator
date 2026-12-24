@@ -1,0 +1,5 @@
+chip8
+*.o
+*.exe
+*.ch8
+chip8-roms/
